@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="./banner.png" width="100%" alt="PraveenKumar M H - Full Stack Developer"/>
+</p>
+
+<br>
+
 <div align="center">
 
 # 👋 Hey, I'm PraveenKumar M H
