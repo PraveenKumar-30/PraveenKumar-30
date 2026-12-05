@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="PraveenKumar M H - Full Stack Developer"/>
+  <img src="./Banner.png" width="100%" alt="PraveenKumar M H - Full Stack Developer"/>
 </p>
 
 <br>
